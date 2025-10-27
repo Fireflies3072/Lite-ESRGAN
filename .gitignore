@@ -1,3 +1,11 @@
+data/
+test_data/
+model_base/
+model_gan/
+test_base/
+test_gan/
+src/temp.py
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
